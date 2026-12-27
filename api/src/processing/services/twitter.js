@@ -15,7 +15,10 @@ const commonHeaders = {
     "authorization": "Bearer AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA",
     "x-twitter-client-language": "en",
     "x-twitter-active-user": "yes",
-    "accept-language": "en"
+    "accept-language": "en",
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-site"
 }
 
 // fix all videos affected by the container bug in twitter muxer (took them over two weeks to fix it????)
